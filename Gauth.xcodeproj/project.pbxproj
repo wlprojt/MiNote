@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E8EDBB022F28DAAE0023104E /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = E8EDBB012F28DAAE0023104E /* FirebaseCore */; };
+		E8EDBB072F28DCC20023104E /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = E8EDBB062F28DCC20023104E /* FirebaseAuth */; };
+		E8EDBB092F28DCCC0023104E /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = E8EDBB082F28DCCC0023104E /* GoogleSignIn */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		E8EDBAE32F28CCAD0023104E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -29,9 +35,22 @@
 		E8EDBAEC2F28CCAD0023104E /* GauthUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GauthUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E8EDBB0E2F28DE0F0023104E /* Exceptions for "Gauth" folder in "Gauth" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E8EDBAD42F28CCAC0023104E /* Gauth */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		E8EDBAD72F28CCAC0023104E /* Gauth */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E8EDBB0E2F28DE0F0023104E /* Exceptions for "Gauth" folder in "Gauth" target */,
+			);
 			path = Gauth;
 			sourceTree = "<group>";
 		};
@@ -52,6 +71,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E8EDBB022F28DAAE0023104E /* FirebaseCore in Frameworks */,
+				E8EDBB072F28DCC20023104E /* FirebaseAuth in Frameworks */,
+				E8EDBB092F28DCCC0023104E /* GoogleSignIn in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +100,7 @@
 				E8EDBAD72F28CCAC0023104E /* Gauth */,
 				E8EDBAE52F28CCAD0023104E /* GauthTests */,
 				E8EDBAEF2F28CCAD0023104E /* GauthUITests */,
+				E8EDBB002F28DAAE0023104E /* Frameworks */,
 				E8EDBAD62F28CCAC0023104E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +113,13 @@
 				E8EDBAEC2F28CCAD0023104E /* GauthUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		E8EDBB002F28DAAE0023104E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +142,9 @@
 			);
 			name = Gauth;
 			packageProductDependencies = (
+				E8EDBB012F28DAAE0023104E /* FirebaseCore */,
+				E8EDBB062F28DCC20023104E /* FirebaseAuth */,
+				E8EDBB082F28DCCC0023104E /* GoogleSignIn */,
 			);
 			productName = Gauth;
 			productReference = E8EDBAD52F28CCAC0023104E /* Gauth.app */;
@@ -195,6 +228,10 @@
 			);
 			mainGroup = E8EDBACC2F28CCAC0023104E;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E8EDBAFF2F28D5BD0023104E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				E8EDBB052F28DC810023104E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E8EDBAD62F28CCAC0023104E /* Products */;
 			projectDirPath = "";
@@ -397,6 +434,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Gauth/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -428,6 +466,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Gauth/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -570,6 +609,43 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E8EDBAFF2F28D5BD0023104E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.8.0;
+			};
+		};
+		E8EDBB052F28DC810023104E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E8EDBB012F28DAAE0023104E /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E8EDBAFF2F28D5BD0023104E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		E8EDBB062F28DCC20023104E /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E8EDBAFF2F28D5BD0023104E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		E8EDBB082F28DCCC0023104E /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E8EDBB052F28DC810023104E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = E8EDBACD2F28CCAC0023104E /* Project object */;
 }
